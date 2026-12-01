@@ -1,0 +1,21 @@
+{
+  "name": "demo-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KeZhang-dev/demotest1201.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KeZhang-dev/demotest1201/issues"
+  },
+  "homepage": "https://github.com/KeZhang-dev/demotest1201#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
